@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 // Cambia 'NOMBRE-DEL-REPO' por el nombre exacto de tu repositorio en GitHub.
 // Si el repo es exactamente 'gvittori.github.io', usa '/' en su lugar.
-const base = process.env.GITHUB_PAGES_BASE || '/NOMBRE-DEL-REPO/';
+const base = process.env.GITHUB_PAGES_BASE || '/GtaClone/';
 
 export default defineConfig(() => {
   return {
