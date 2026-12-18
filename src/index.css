@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #111317;
+  color: #f4f5f7;
+  font-family: 'Impact', 'Arial Black', system-ui, -apple-system, sans-serif;
+}
+
+.hud-mono {
+  font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 1997 GTA1 crisp black-outlined yellow & green arcade lettering */
+.gta-gold-text {
+  color: #facc15;
+  text-shadow:
+    -2px -2px 0 #000,
+     2px -2px 0 #000,
+    -2px  2px 0 #000,
+     2px  2px 0 #000,
+     0px  3px 0 #000;
+  letter-spacing: 0.04em;
+}
+
+.gta-green-text {
+  color: #65e61c;
+  text-shadow:
+    -1.5px -1.5px 0 #000,
+     1.5px -1.5px 0 #000,
+    -1.5px  1.5px 0 #000,
+     1.5px  1.5px 0 #000;
+}
+
+.gta-outline {
+  text-shadow:
+    -1.5px -1.5px 0 #000,
+     1.5px -1.5px 0 #000,
+    -1.5px  1.5px 0 #000,
+     1.5px  1.5px 0 #000,
+     0px  2px 0 #000;
+}
+
+.gta-panel {
+  background-color: rgba(12, 14, 18, 0.88);
+  border: 2px solid #2e3440;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.75);
+}
+
+.gta-btn {
+  background-color: #1c212b;
+  border: 2px solid #475569;
+  color: #e2e8f0;
+  cursor: pointer;
+  transition: transform 0.08s ease, border-color 0.1s ease, background-color 0.1s ease;
+}
+
+.gta-btn:hover {
+  background-color: #273040;
+  border-color: #facc15;
+  color: #facc15;
+}
+
+.gta-btn:active {
+  transform: translateY(1px);
+}
+
+@keyframes gtaBlink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0.25; }
+}
+
+.gta-blink {
+  animation: gtaBlink 0.7s steps(2, start) infinite;
+}

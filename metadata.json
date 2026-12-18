@@ -1,0 +1,6 @@
+{
+  "name": "Liberty 97 — 2.5D Top-Down City Engine",
+  "description": "Browser-based 1997 GTA1-inspired 2.5D top-down city engine with fixed-timestep loop, dynamic camera zoom, and perspective building extrusion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
